@@ -84,10 +84,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "Maison Royale offers timeless Indian heritage luxury — opulent suites, fine dining, and grand banquet venues for unforgettable stays and celebrations." },
       { name: "author", content: "Maison Royale" },
       { property: "og:title", content: "Maison Royale — Luxury Heritage Hotel & Resort" },
-      { property: "og:description", content: "Opulent suites, fine dining, and grand banquet venues." },
+      { property: "og:description", content: "Maison Royale offers timeless Indian heritage luxury — opulent suites, fine dining, and grand banquet venues for unforgettable stays and celebrations." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Maison Royale — Luxury Heritage Hotel & Resort" },
+      { name: "twitter:description", content: "Maison Royale offers timeless Indian heritage luxury — opulent suites, fine dining, and grand banquet venues for unforgettable stays and celebrations." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c50c42cc-146f-4be4-b394-6257e782477d/id-preview-9c1c0e08--3c63d993-1887-4d2c-98df-7bdf52fdb1b2.lovable.app-1781266285841.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c50c42cc-146f-4be4-b394-6257e782477d/id-preview-9c1c0e08--3c63d993-1887-4d2c-98df-7bdf52fdb1b2.lovable.app-1781266285841.png" },
     ],
     links: [
       {
